@@ -187,7 +187,11 @@ export function EventLandingRenderer({
               {hero.heading || meta.name}
             </h1>
             {hero.subheading && (
-              <p className="mt-2 text-base sm:text-lg text-slate-600 max-w-3xl mx-auto">
+              <p
+                className={`mt-2 text-base sm:text-lg text-slate-600 max-w-3xl ${
+                  isClassic ? 'mx-auto' : ''
+                }`}
+              >
                 {hero.subheading}
               </p>
             )}
