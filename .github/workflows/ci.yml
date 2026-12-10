@@ -37,7 +37,9 @@ jobs:
           DB_USERNAME: eventora
           DB_PASSWORD: eventora_test_password
           MAIL_ENABLED: false
-        run: ./mvnw test -B
+        run: |
+          chmod +x mvnw
+          ./mvnw test -B
 
   frontend:
     runs-on: ubuntu-latest
