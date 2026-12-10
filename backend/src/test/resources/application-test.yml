@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/eventora_test}
+    username: ${DB_USERNAME:eventora}
+    password: ${DB_PASSWORD:eventora_dev_password}
+app:
+  mail:
+    enabled: false
+  storage:
+    upload-dir: ./target/test-uploads
